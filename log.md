@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | `machines.md` (What runs on tower): Media Safe Shutdown script reported fixed (Bhargav's yes); the 🔍 and "waits for yes" removed. Proposal removed from `waiting.md`. | Moony (from pensieve/2026-12-06-claude-rogfractal-media-safe-shutdown-fixed.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): before-reboot Safe Shutdown scripts and start order after a reboot added. | Moony (from pensieve/2026-12-06-claude-rogfractal-pandora-safe-shutdown.md, pensieve/2026-12-06-claude-rogfractal-tower-boot-order.md) |
 | 2026-12-06 | Mad-Eye filed: `machines.md` (tower row; first-run findings and Drive mounts under "What runs on tower"), `index.md` (Tower tab next to dashboard), `projects.md` (marauders-map row). | Moony (from pensieve/2026-12-06-claude-rogfractal-mad-eye.md) |
 | 2026-12-06 | Dashboard address added: `projects.md` (marauders-map row) and `index.md` (Running the map). | Moony (from pensieve/2026-12-06-claude-rogfractal-dashboard.md) |
