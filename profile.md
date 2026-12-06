@@ -24,5 +24,3 @@ through `pensieve/`. Written 2026-12-06 from `method.md` and sessions.
 - Names that leave room for more of the same kind (`nextcloudmcp.cl9.site`, not `mcp.cl9.site`).
 - Things he looks at should look good: modern, clean (e.g. the planned dashboard).
 - Separate things stay separate (work vs home, `hermes-fun` vs Home Hermes, cluttered-mind vs this map).
-
-- TEST direct edit by Claude Code on ROGfractal, 2026-12-06: Moony should put this page back.
