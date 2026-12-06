@@ -9,6 +9,7 @@ Read it when a question touches any of that. Plain chat that doesn't: skip it. D
 
 **Where this folder is:** Google Drive `pandora/marauders-map/`. ROGfractal: `G:\My Drive\megadrive\pandora\marauders-map`.
 tower: `/mnt/disks/gdrivepandora/marauders-map`. It is the one live copy: no pull needed.
+From anywhere else: connect to Floo (MCP) at `https://floomcp.cl9.site/mcp`.
 
 ## Read
 1. `index.md`, then only the pages the question needs. At the start of a project session, mention each item in

@@ -19,6 +19,7 @@ One line per page. Read this first, then open only the pages the question needs.
 - `AGENTS.md`: the front door for every AI
 - `pensieve/`: the inbox: everyone adds notes here only; Moony files them. Rules in `pensieve/README.md`
 - `_moony/`: Moony's own files: `waiting.md` (proposals for his yes), `status.json`
+- Floo: the door for every AI, `https://floomcp.cl9.site/mcp`
 - `log.md`: change log of the map (date, change, who)
 - The product (Moony's code, templates, skill, plan): GitHub `BhargavRajGuru/marauders-map`
 

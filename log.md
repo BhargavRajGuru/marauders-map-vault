@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | Floo filed: `projects.md` (marauders-map row: address, connected AIs incl. ChatGPT and Codex), `machines.md` (tower row), `index.md` (Running the map), `AGENTS.md` (Where this folder is); port and appdata path in `private/machines-private.md`. | Moony (from pensieve/2026-12-06-claude-rogfractal-floo-live.md, 2026-12-06-173534-chatgpt-chatgpt-is-now-connected-to-marauders-map.md, 2026-12-06-173701-codex-codex-desktop-floo-connection.md) |
 | 2026-12-06 | `machines.md`: added "What runs on tower" (54 containers, 2 VMs, read 2026-12-06); to-do removed. `projects.md`: Lunabook row notes it also runs on tower. | Moony (from pensieve/2026-12-06-claude-rogfractal-tower-containers.md) |
 | 2026-12-06 | New `private/machines-private.md` (IPs, logins, keys, ports moved from `machines.md`, which now points to it); `index.md` and `AGENTS.md` (Write) updated. Approved by Bhargav. | Moony (from pensieve/2026-12-06-165914-claude-yes-to-private-folder-proposal.md) |
 | 2026-12-06 | Proposal added to `_moony/waiting.md`: new `private/` folder for IPs, logins, keys, ports; no page changed. | Moony (from pensieve/2026-12-06-claude-rogfractal-private-folder.md) |

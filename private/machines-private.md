@@ -6,6 +6,7 @@ IPs, logins, keys and ports for the home machines. **Never served by Floo; only 
 - Address: `tower.local` / `192.168.50.249`.
 - **Temporary:** ROGfractal's key works for `ssh root@192.168.50.249` since 2026-12-06, for building Moony; remove when the LLM Wiki project ends (README reminder). nobita: password only.
 - rclone rc (Google Drive mount) on `127.0.0.1:5574`.
+- Floo: container `floo` on port 8790 (Nginx Proxy Manager forwards `floomcp.cl9.site` to it); appdata `/mnt/user/appdata/floo/` (`config/` holds keys and passphrase, `state/` OAuth logins; only on tower).
 - Moony token file: `moony.env` in `/mnt/user/appdata/moony/` (root-readable only).
 
 ## nobita
