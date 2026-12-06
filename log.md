@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | `projects.md`: backup repo added to marauders-map row. `machines.md`: Moony's container, image, appdata and token file location added to tower's row. | Moony (from pensieve/2026-12-06-claude-rogfractal-vault-backup.md) |
 | 2026-12-06 | `projects.md`: marauders-map row updated (vault folder, status, last checked). | Moony (from pensieve/2026-12-06-claude-rogfractal-marauders-map-status.md) |
 | 2026-12-06 | **Vault is live:** the map's pages moved from the git repo to Google Drive `pandora/marauders-map/`; Moony started on tower. New `reminders.md` (from the repo README); `AGENTS.md` and `index.md` rewritten for the vault. The GitHub repo now holds only the product. | Claude Code, ROGfractal → tower |
 | 2026-12-06 | Moony built: `moony/` (Dockerfile, loop script, guard prompts, README); image `moony:latest` built on tower in `/mnt/user/appdata/moony/`, not started yet. tower facts (Unraid 7.0.1, Drive mount) in `machines.md`. | Claude Code, ROGfractal → tower |
