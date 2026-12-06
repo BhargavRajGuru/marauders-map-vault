@@ -7,6 +7,7 @@ One line per page. Read this first, then open only the pages the question needs.
 - `machines.md`: every home machine: what it is, how to reach it, where repos live
 - `method.md`: how we start, document and maintain a home project; how to read with few tokens
 - `timeline.md`: milestones per project (Mermaid Gantt)
+- `private/`: IPs, logins, keys, ports (`machines-private.md`). Never served by Floo; only for AIs at home
 - `reminders.md`: things to mention at the start of a project session
 
 ## Bhargav

@@ -1,0 +1,19 @@
+# Machines: private details
+
+IPs, logins, keys and ports for the home machines. **Never served by Floo; only for AIs at home.** No passwords or key contents here, ever. Moved from `machines.md` on 2026-12-06.
+
+## tower (Unraid)
+- Address: `tower.local` / `192.168.50.249`.
+- **Temporary:** ROGfractal's key works for `ssh root@192.168.50.249` since 2026-12-06, for building Moony; remove when the LLM Wiki project ends (README reminder). nobita: password only.
+- rclone rc (Google Drive mount) on `127.0.0.1:5574`.
+- Moony token file: `moony.env` in `/mnt/user/appdata/moony/` (root-readable only).
+
+## nobita
+- `ssh bhargavrj@nobita` from ROGfractal works with the key in `~/.ssh` (no password).
+- LAN `192.168.50.240`, Tailscale `100.102.104.74`.
+- gh logged in as `BhargavRajGuru`.
+
+## Hetzner (hostname `pippo`)
+- `ssh root@46.62.159.28` + root password ✅ (2026-11-28). Password login works; ROGfractal's key (`~/.ssh/id_ed25519`, no passphrase) was also added to root on 2026-11-28 because **herdr needs a key** (its background connections can't ask for a password). Added to herdr from ROGfractal ✅ 2026-11-28 (label `pippo`; IDs via `herdr machine list`).
+- `bhargavrj` works on the Hetzner web console but SSH refuses its password (cause not found) and it is **not in sudoers**. Web console: console.hetzner.com → server → >_
+- Dashboard `pangolin.cl9.space`, base domain **cl9.space**. Firewall (ufw) is off.

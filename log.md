@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | New `private/machines-private.md` (IPs, logins, keys, ports moved from `machines.md`, which now points to it); `index.md` and `AGENTS.md` (Write) updated. Approved by Bhargav. | Moony (from pensieve/2026-12-06-165914-claude-yes-to-private-folder-proposal.md) |
 | 2026-12-06 | Proposal added to `_moony/waiting.md`: new `private/` folder for IPs, logins, keys, ports; no page changed. | Moony (from pensieve/2026-12-06-claude-rogfractal-private-folder.md) |
 | 2026-12-06 | `timeline.md`: direct test edit (an HTML comment) put back; nothing filed. | Moony (from pensieve/2026-12-06-1347-direct-edit-timeline.md) |
 | 2026-12-06 | `profile.md`: direct test edit put back to the `moony-last` text; nothing filed, `profile.md` changes need Bhargav's yes. | Moony (from pensieve/2026-12-06-direct-edit-profile.md) |
