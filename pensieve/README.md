@@ -23,3 +23,13 @@ the real pages and removes it from here. History keeps every note, so nothing is
 ## How Moony sorts (running on tower since 2026-12-06, checks every 10 min)
 Moony decides every change itself, small or big (Bhargav's decision, 2026-12-06): nothing waits for a yes. Big
 changes are noted in `_moony/waiting.md` for his information. Each merge is a commit, so `git revert` undoes it.
+
+## Review light (live 2026-12-06)
+Ordinary changes need no review: the work is already reviewed while he does it with an AI. Only abnormal activity
+needs his eyes. The dashboard's Brain tab has a review light: **green** = no page changed since 06:00;
+**amber** = Moony changed pages today, nothing to do (green again next morning); **red** = something unusual:
+after a run more than 5 pages changed (`log.md`, `index.md` not counted), more than 200 lines deleted, a page
+deleted or emptied, `AGENTS.md` changed, or Moony set an alarm; or more than 20 new notes within an hour; or 3+
+pages edited directly at once. On red Moony pauses (snapshots, put-backs and backup continue; new notes wait in
+`pensieve/`). Only the logged-in dashboard clears it: an optional message (becomes a note) and "resume Moony" or
+"undo these changes and resume". A note can't clear red. Phone notification on red: later.
