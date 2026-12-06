@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | `machines.md` (What runs on tower): full audit before first backup added (healthy items, fixes, open items for Bhargav); authentik-worker marked restarted. | Moony (from pensieve/2026-12-06-195942-claude-tower-full-audit-before-first-backup.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): backups line added (Appdata Backup set up; Nextcloud AIO skipped; new containers skipped). | Moony (from pensieve/2026-12-06-194608-claude-tower-backups-nextcloud-left-out-new-containers-sk.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): Media Safe Shutdown script reported fixed (Bhargav's yes); the 🔍 and "waits for yes" removed. Proposal removed from `waiting.md`. | Moony (from pensieve/2026-12-06-claude-rogfractal-media-safe-shutdown-fixed.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): before-reboot Safe Shutdown scripts and start order after a reboot added. | Moony (from pensieve/2026-12-06-claude-rogfractal-pandora-safe-shutdown.md, pensieve/2026-12-06-claude-rogfractal-tower-boot-order.md) |
