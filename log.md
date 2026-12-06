@@ -5,6 +5,9 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | Proposal added to `_moony/waiting.md`: new page `tower-runbook.md` (tower recovery guide); no page created. | Moony (from pensieve/2026-12-06-204025-claude-tower-recovery-guide-runbook-how-to-fix-or-restore.md) |
+| 2026-12-06 | `machines.md` (What runs on tower): duplicate Jellyfin mount script marked deleted; Docker image cleanup decision and rules added; parity check time corrected to Berlin time. | Moony (from pensieve/2026-12-06-203846-claude-tower-three-facts-missing-from-machines-md.md) |
+| 2026-12-06 | `machines.md` (What runs on tower): clutter removed (appdata folders, templates) and time zone now Europe/Berlin added. | Moony (from pensieve/2026-12-06-203645-claude-tower-clutter-removed-time-zone-now-europe-berlin.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): first backup done, timeouts raised, clutter cleared, parity check running, array does not auto-start; open items listed. | Moony (from pensieve/2026-12-06-203026-claude-tower-first-appdata-backup-done-timeouts-raised-pa.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): full audit before first backup added (healthy items, fixes, open items for Bhargav); authentik-worker marked restarted. | Moony (from pensieve/2026-12-06-195942-claude-tower-full-audit-before-first-backup.md) |
 | 2026-12-06 | `machines.md` (What runs on tower): backups line added (Appdata Backup set up; Nextcloud AIO skipped; new containers skipped). | Moony (from pensieve/2026-12-06-194608-claude-tower-backups-nextcloud-left-out-new-containers-sk.md) |
