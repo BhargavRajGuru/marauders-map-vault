@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | Proposal added to `_moony/waiting.md`: new `private/` folder for IPs, logins, keys, ports; no page changed. | Moony (from pensieve/2026-12-06-claude-rogfractal-private-folder.md) |
 | 2026-12-06 | `timeline.md`: direct test edit (an HTML comment) put back; nothing filed. | Moony (from pensieve/2026-12-06-1347-direct-edit-timeline.md) |
 | 2026-12-06 | `profile.md`: direct test edit put back to the `moony-last` text; nothing filed, `profile.md` changes need Bhargav's yes. | Moony (from pensieve/2026-12-06-direct-edit-profile.md) |
 | 2026-12-06 | `projects.md`: backup repo added to marauders-map row. `machines.md`: Moony's container, image, appdata and token file location added to tower's row. | Moony (from pensieve/2026-12-06-claude-rogfractal-vault-backup.md) |
