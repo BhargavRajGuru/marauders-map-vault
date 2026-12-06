@@ -17,7 +17,7 @@ Status words: **active** · **paused** · **planned** · **done** · **retired**
 | **D:\hermes** | Not looked at | ? | `D:\hermes`: **not on D: any more** (Claude still keeps its memory under `~/.claude/projects/D--hermes`) | ? | unknown, folder gone | 2026-11-28 |
 | **Owlery** | One Docker container for all Telegram bots (buttons, no AI) + one MCP server for all AIs. First module: `timetracker` (Toggl Track timer for Mrs. Norris) | tower | `D:\projects\owlery` | `BhargavRajGuru/owlery` | **running on tower**: Mrs. Norris (Telegram + OpenBot), `owlerymcp.cl9.site` | 2026-11-30 |
 | **grocy-ai** | Grocy-next (stock, recipes, shopping) + mcp-grocy MCP server so AI can use it (Claude Code now, phone later) | pippo (Hetzner) | `D:\projects\grocy-ai` | `BhargavRajGuru/grocy-ai` | active, first version working (phone access not yet) | 2026-11-28 |
-| **marauders-map** | This map | all | `D:\projects\marauders-map`; nobita `~/marauders-map` | `BhargavRajGuru/marauders-map` | active | 2026-11-27 |
+| **marauders-map** | This map (the vault) and its guard Moony | all; Moony on tower | vault `G:\My Drive\megadrive\pandora\marauders-map` (tower `/mnt/disks/gdrivepandora/marauders-map`); product repo `D:\projects\marauders-map` | `BhargavRajGuru/marauders-map` (product only: Moony's code, templates, skill, plan) | active; vault live in Google Drive, Moony running on tower (Docker, `/mnt/user/appdata/moony/`) | 2026-12-06 |
 
 ### On nobita (read over SSH 2026-11-27; only names, remotes and last commit, contents not read yet)
 | Project | Folder on nobita | GitHub | Last commit | Status |
