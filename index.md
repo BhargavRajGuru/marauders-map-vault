@@ -20,7 +20,7 @@ One line per page. Read this first, then open only the pages the question needs.
 - `pensieve/`: the inbox: everyone adds notes here only; Moony files them. Rules in `pensieve/README.md`
 - `_moony/`: Moony's own files: `waiting.md` (proposals for his yes), `status.json`
 - Floo: the door for every AI, `https://floomcp.cl9.site/mcp`
-- Dashboard: `https://floomcp.cl9.site/dashboard`: live graph of the map, status per AI, Moony's health (Floo passphrase)
+- Dashboard: `https://floomcp.cl9.site/dashboard`: live graph of the map, status per AI, Moony's health (Floo passphrase). Tower tab (`https://floomcp.cl9.site/dashboard#tower`): Mad-Eye's read-only watch of tower
 - `log.md`: change log of the map (date, change, who)
 - The product (Moony's code, templates, skill, plan): GitHub `BhargavRajGuru/marauders-map`
 
