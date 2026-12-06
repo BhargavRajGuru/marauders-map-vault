@@ -1,0 +1,58 @@
+# Projects (home)
+
+Every home project, where it lives and how it's doing. Each project's own `README.md` is its source of truth;
+this list only points there. **Last checked:** 2026-11-28 on ROGfractal.
+
+Status words: **active** · **paused** · **planned** · **done** · **retired** · **unknown** (not looked at yet).
+
+| Project | What it is | Machine(s) | Folder (ROGfractal) | GitHub (private) | Status | Last checked |
+|---|---|---|---|---|---|---|
+| **Home Hermes** | Hermes Agent + Hindsight memory on Unraid; Discord/Telegram bots; daily capture | tower | `D:\projects\hermes-home(unraid)` | `BhargavRajGuru/hermes-home-unraid` | active | 2026-11-27 |
+| **Home second brain** | Obsidian vault `cluttered-mind` + `/journal` (Claude Code) that turns the inbox into daily pages | ROGfractal, Google Drive | `D:\projects\setup-secondbrain-home-windows` (code); vault `G:\My Drive\megadrive\pandora\cluttered-mind` | `BhargavRajGuru/setup-secondbrain-home-windows` | active, parts untested | 2026-11-27 |
+| **Lunabook** | Planned dashboard webapp for the second brain (journal, moods, habits, chat with Hermes). Test on nobita, then a container on tower | nobita → tower | `D:\projects\lunabook`; nobita `~/projects/lunabook` | `BhargavRajGuru/lunabook` | stage 1 done; stage 2's five steps built and pushed 2026-12-01: real files, an index (ten years load in 0.2 s), recent history only, Polaroid thumbnails, a yearly task archive, an outbox so no change is lost, live updates between devices. Two reviews done and fixed. Also built 2026-12-01: Must/Should/Want, Eisenhower Matrix, Plan Your Days, a day timeline with drag and drop, and the small gaps (people rename, habit archive and pauses, feelings editor, Back button, .heic prints). Next: a test with real journal pages, then stage 4 (tower); Hermes last, as the user decided. Container `lunabook` runs on nobita at `http://100.102.104.74:9130` (Tailscale only). A throwaway Playwright browser image is kept on nobita until the project is finished. `D:\projects\lunabook` last pulled 2026-11-28, so pull it | 2026-12-01 |
+| **Hermes fun** | Separate throwaway Hermes for testing (`Hermes-Agent-fun`). Kept apart from Home Hermes on purpose | tower | `D:\projects\hermes-fun` | 🔍 | active? 🔍 | not read |
+| **OpenClaw** | OpenClaw assistant on Unraid with FreeLLMAPI on Hetzner, Telegram, Evernote `/scratch` | tower, Hetzner | `D:\projects\openclaw\openclaw-setup` | none yet (git repo, no commits) | working, last change 2026-10-26 | 2026-11-27 |
+| **Nextcloud + MCP** | Nextcloud AIO on Unraid; Nextcloud MCP server at `nextcloudmcp.cl9.site` for Claude/ChatGPT | tower | none | none | unknown (started 2026-10-31) | from old notes only |
+| **openbot** | OpenBot ([nightly-labs/openbot](https://github.com/nightly-labs/openbot)) as Docker on Unraid, used via openbot.run/app; learning to build agents. Agents: Dobby (chat, planned), **Mrs. Norris** (work-time watcher via Owlery, working 2026-11-30), **Molly** (Grocy kitchen agent via grocy MCP, working 2026-11-28) | tower | `D:\projects\openbot` | `BhargavRajGuru/openbot` | started; Molly and Mrs. Norris working; Hindsight memory for Molly planned (own bank `openbot`) | 2026-11-30 |
+| **D:\hermes** | Not looked at | ? | `D:\hermes`: **not on D: any more** (Claude still keeps its memory under `~/.claude/projects/D--hermes`) | ? | unknown, folder gone | 2026-11-28 |
+| **Owlery** | One Docker container for all Telegram bots (buttons, no AI) + one MCP server for all AIs. First module: `timetracker` (Toggl Track timer for Mrs. Norris) | tower | `D:\projects\owlery` | `BhargavRajGuru/owlery` | **running on tower**: Mrs. Norris (Telegram + OpenBot), `owlerymcp.cl9.site` | 2026-11-30 |
+| **grocy-ai** | Grocy-next (stock, recipes, shopping) + mcp-grocy MCP server so AI can use it (Claude Code now, phone later) | pippo (Hetzner) | `D:\projects\grocy-ai` | `BhargavRajGuru/grocy-ai` | active, first version working (phone access not yet) | 2026-11-28 |
+| **marauders-map** | This map | all | `D:\projects\marauders-map`; nobita `~/marauders-map` | `BhargavRajGuru/marauders-map` | active | 2026-11-27 |
+
+### On nobita (read over SSH 2026-11-27; only names, remotes and last commit, contents not read yet)
+| Project | Folder on nobita | GitHub | Last commit | Status |
+|---|---|---|---|---|
+| **profile-archive** | `~/profile-archive` | `BhargavRajGuru/profile-archive` | 2026-11-25 "Record filename suffix verification and deployment" | active? 🔍 |
+| **surfer** | `~/projects/surfer` | none (a fork, no `origin`) | 2026-11-22 "Document the fork for people and coding agents" | active? 🔍 |
+| **the-three-musketeers** | `~/the-three-musketeers` | `BhargavRajGuru/the-three-musketeers` | 2026-03-17 | unknown 🔍 |
+| **academic-cv** (website) | `~/website/academic-cv` | `BhargavRajGuru/academic-cv` | 2026-01-07 | unknown 🔍 |
+| **foolish.me** (website) | `~/website/foolish.me` | `BhargavRajGuru/foolish.me` | 2026-01-05 | unknown 🔍 |
+| **newfoolish.me** (website) | `~/website/newfoolish.me` (no commits) + `~/website/newfoolish.me_backupandtrash` (`BhargavRajGuru/newfoolish.me`, 2026-01-06) | see left | | unknown 🔍 |
+| hugo-theme-academic-cv | `~/website/hugo-theme-academic-cv` | upstream `HugoBlox/…` (not yours) | | theme copy |
+| kit (HugoBlox) | `~/website/repo/kit` | upstream `HugoBlox/kit` (not yours) | 2026-01-26 | website tooling copy |
+
+Other folders/scripts in nobita's `~` not looked at yet: `reference-manager`, `crazyforinsta` + `*insta.sh`,
+Jupyter launchers (`jupyter_mamba/pftl/pydwf/scarlet/trinket.sh`), Hugo tmux launchers (also `anshikamishra.com`,
+`ikigai`), `mount_pinkdrive.sh` / `mount_sdrive.sh`, `backup`, `condaenv`, a RustDesk `.deb` + backup.
+
+## How they connect
+```
+Home Hermes (tower) ──writes──► Google Drive pandora/inbox ──/journal (ROGfractal)──► vault cluttered-mind
+        ▲                                                                                 │
+        └──────────────── Lunabook (nobita for testing, later tower) reads/chat ◄─────────┘
+Hermes fun · OpenClaw · Nextcloud MCP: separate, share only the Unraid server (and NPM / cl9.site)
+grocy-ai: separate, on pippo (Hetzner), behind Pangolin on cl9.space
+Owlery (tower, running): Telegram button bots ──MCP──► Mrs. Norris in openbot (and Claude Code, Hermes)
+```
+Shared pieces: domain **cl9.site** (Cloudflare + Nginx Proxy Manager on tower), the network `pokeproxy`.
+
+## To do
+- [ ] Add one line to Home Hermes's and OpenClaw's memory: "only when developing or maintaining a home project,
+  read marauders-map first; never for everyday chat" (they don't read Claude skills). Postponed by him 2026-11-27.
+- [ ] Read each nobita project's README and fill its row (what it is, status).
+- [ ] Decide which nobita scripts/folders are projects of their own.
+- [ ] Remove the GitHub token stored inside `foolish.me`'s git remote on nobita (revoke it on GitHub first).
+- [ ] Read `D:\projects\hermes-fun` and `D:\hermes`, fill their rows.
+- [ ] openbot: record how it runs on tower (image, ports, appdata). (README + repo done 2026-11-30.)
+- [ ] OpenClaw: first commit and a private GitHub repo.
+- [ ] Nextcloud + MCP: does it need its own repo? Check what's running.

@@ -1,0 +1,33 @@
+# Log: changes to the map
+
+Newest first. One row per change: date, what changed, who (which AI and machine, or Bhargav).
+Moved here from `README.md` on 2026-12-06; older rows have no "who".
+
+| Date | Change | Who |
+|---|---|---|
+| 2026-12-06 | **Vault is live:** the map's pages moved from the git repo to Google Drive `pandora/marauders-map/`; Moony started on tower. New `reminders.md` (from the repo README); `AGENTS.md` and `index.md` rewritten for the vault. The GitHub repo now holds only the product. | Claude Code, ROGfractal → tower |
+| 2026-12-06 | Moony built: `moony/` (Dockerfile, loop script, guard prompts, README); image `moony:latest` built on tower in `/mnt/user/appdata/moony/`, not started yet. tower facts (Unraid 7.0.1, Drive mount) in `machines.md`. | Claude Code, ROGfractal → tower |
+| 2026-12-06 | `method.md`: removed the "commit after every change in long sessions" line added earlier today: it reached into project repos, which this project doesn't change. | Claude Code, ROGfractal |
+| 2026-12-06 | Core rules: everyone writes to Pensieve, only Moony writes the map; two folders (live vault on any storage, e.g. Google Drive `pandora/marauders-map/`; git history only on tower, GitHub as backup); design review with 8 fixes; scope = marauders-map only. `plan.md`, `AGENTS.md`, `README.md`, `pensieve/README.md` updated. | Claude Code, ROGfractal |
+| 2026-12-06 | Step 1 of the LLM Wiki plan: `index.md`, `profile.md`, `people/`, `topics/`, `pensieve/` (inbox), this `log.md`; `AGENTS.md` rewritten as a short front door for any AI ("project work only" dropped); skill, `method.md` and `README.md` updated. | Claude Code, ROGfractal |
+| 2026-12-06 | `plan.md`: marauders-map to become an LLM Wiki for any AI (after Tina Huang's Pi Brain); 18 decisions, Moony (Claude Code on tower) as steward, `pensieve/` as inbox. Item 1 decided: go beyond Tina (git first, then a web address). Research report on remote access added. | Claude Code, ROGfractal |
+| 2026-12-01 | Lunabook: three task views, the day timeline and the small gaps built; Hermes moved to last. | |
+| 2026-12-01 | Lunabook: review 2 fixed, step 5 (live updates) done; stage 2's five steps built. | |
+| 2026-12-01 | Lunabook: stage 2 step 4 done (index, recent history, thumbnails, yearly task archive). | |
+| 2026-12-01 | Lunabook: stage 2 steps 2 and 3 done (safe saving, every screen on real files, live weather), plus a review of 18 problems, most fixed. Throwaway Playwright browser image kept on nobita until the project ends. | |
+| 2026-12-01 | Lunabook: stage 2 step 1 (backend skeleton) pushed; its container runs on nobita on Tailscale port 9130. | |
+| 2026-11-30 | openbot: Hindsight memory for Molly planned (own bank `openbot`, via MCP); status column brought up to date. | |
+| 2026-11-30 | Owlery running on tower (owlerymcp.cl9.site); Mrs. Norris working in Telegram and OpenBot. | |
+| 2026-11-30 | nobita has its own purpose: not a helper machine for builds/tests/gh; ask first. | |
+| 2026-11-30 | Rule: ask before running anything on another machine (nobita, tower, pippo); noted what is left on nobita. | |
+| 2026-11-30 | Owlery: timetracker built and tested; nobita has a clone in ~/projects/owlery. | |
+| 2026-11-30 | method.md: finish the project first; non-urgent items go to To-do → Later. | |
+| 2026-11-30 | New project Owlery (planned): one box for all Telegram bots + one MCP server; timeline milestones for openbot and Owlery. | |
+| 2026-11-30 | openbot now in git, private repo `BhargavRajGuru/openbot`; Mrs. Norris added to its row. | |
+| 2026-11-28 | All 7 home project folders on ROGfractal moved from `D:\<name>` into `D:\projects\<name>` (names unchanged). Paths updated in this map, the skill, the project READMEs/CLAUDE.md and Claude's project memories. `D:\hermes` found missing. | |
+| 2026-11-28 | New project **grocy-ai** (pippo): Grocy-next + mcp-grocy MCP server, repo `BhargavRajGuru/grocy-ai`. pippo's containers listed in `machines.md`. | |
+| 2026-11-27 | Created from the home repos on ROGfractal: machines, projects, method, templates, skill. nobita, Hetzner, `hermes-fun` and `D:\hermes` not checked yet (🔍). | |
+| 2026-11-27 | GitHub repo created (private, via gh on nobita). Cloned on nobita, skill installed there. nobita's repos listed in `projects.md`, its details in `machines.md`. | |
+| 2026-11-27 | Token-saving reading rule + "Where we are" block in `method.md` and the template; `timeline.md` (Gantt); `scripts/census.sh` (ROGfractal: 0 missing); skill installed for Claude Code on ROGfractal. | |
+| 2026-11-27 | Map is read only for project work, never for everyday AI use (skill description, `AGENTS.md`, `method.md`). Replaced 2026-12-06. | |
+| 2026-11-27 | `openbot` row: self-hosted on tower (Unraid), learning agents; first agent planned (Dobby). | |
