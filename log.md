@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-06 | `projects.md` (marauders-map row): setup kit for a second map (SETUP.md, vault-template, map skill), new settings, work map not built. | Moony (from pensieve/2026-12-06-222028-claude-setup-kit-for-a-second-map-e-g-work-is-ready.md) |
 | 2026-12-06 | `pensieve/README.md` (Review light section) and `projects.md` (marauders-map row): review light on the dashboard described. | Moony (from pensieve/2026-12-06-215751-claude-review-light-on-the-dashboard-how-moony-is-watched.md) |
 | 2026-12-06 | New page `tower-runbook.md` (tower recovery guide, word for word; DB ports moved to `private/machines-private.md`); linked from `index.md` and `machines.md`. Proposal removed from `waiting.md`. | Moony (from pensieve/2026-12-06-204025-claude-tower-recovery-guide-runbook-how-to-fix-or-restore.md) |
 | 2026-12-06 | Old approval wording removed: `AGENTS.md`, `index.md`, `pensieve/README.md`, `_moony/waiting.md` header; Moony now decides all changes. | Moony (from pensieve/2026-12-06-212042-claude-decision-moony-decides-big-changes-itself-no-more-.md) |
