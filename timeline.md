@@ -79,5 +79,3 @@ gantt
 
 ## Not dated yet 🔍
 Hermes fun, `D:\hermes`, and the nobita folders without git (see `projects.md`).
-
-<!-- TEST direct edit 2, 2026-12-06: should be put back by the script -->
