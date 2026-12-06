@@ -18,3 +18,6 @@ IPs, logins, keys and ports for the home machines. **Never served by Floo; only 
 - `ssh root@46.62.159.28` + root password ✅ (2026-11-28). Password login works; ROGfractal's key (`~/.ssh/id_ed25519`, no passphrase) was also added to root on 2026-11-28 because **herdr needs a key** (its background connections can't ask for a password). Added to herdr from ROGfractal ✅ 2026-11-28 (label `pippo`; IDs via `herdr machine list`).
 - `bhargavrj` works on the Hetzner web console but SSH refuses its password (cause not found) and it is **not in sudoers**. Web console: console.hetzner.com → server → >_
 - Dashboard `pangolin.cl9.space`, base domain **cl9.space**. Firewall (ufw) is off.
+
+## tower: app database ports (from the recovery guide, 2026-12-06)
+- paperless → postgres 5433 + redis 6380; joplin → postgres 5434; chevereto → mariadb 3306; TubeArchivist → redis 6381 + Elasticsearch 9200.

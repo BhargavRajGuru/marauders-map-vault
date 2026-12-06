@@ -23,6 +23,7 @@ nobita checked over SSH; Hetzner SSH checked 2026-11-28).
 **BhargavTUF** (work laptop) and the work Hermes/second brain belong to **unibrain**, not here.
 
 ## What runs on tower
+Recovery guide (reboot order, failures, restore): `tower-runbook.md`.
 Read 2026-12-06 with `docker ps -a` and `virsh list --all`. **Docker: 54 containers, 51 running, 3 stopped.** Stopped: OpenClaw (exited 5 weeks ago), nextcloud-aio-borgbackup (8 weeks ago), nextcloud-aio-watchtower (29 h ago, normal for AIO). Unhealthy at the time: authentik-worker (restarted 2026-12-06, healthy again).
 - AI / home projects: Hermes-Agent, Hermes-Agent-fun, hindsight, openbot, Owlery, lunabook, moony, floo, n8n, MCP-Nextcloud
 - Nextcloud AIO: mastercontainer, apache, nextcloud, database, redis, collabora, talk, notify-push, imaginary, fulltextsearch, whiteboard (+ borgbackup, watchtower stopped)

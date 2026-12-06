@@ -21,5 +21,5 @@ the real pages and removes it from here. History keeps every note, so nothing is
 - Want it kept word for word? Add `unedited: true` to the front-matter; Moony files it as is.
 
 ## How Moony sorts (running on tower since 2026-12-06, checks every 10 min)
-Small fixes (dates, links, typos, a status line) go straight into the pages. Big changes (new pages, `profile.md`,
-anything about people, deleting) wait for Bhargav's yes. Each merge is a commit, so `git revert` undoes it.
+Moony decides every change itself, small or big (Bhargav's decision, 2026-12-06): nothing waits for a yes. Big
+changes are noted in `_moony/waiting.md` for his information. Each merge is a commit, so `git revert` undoes it.

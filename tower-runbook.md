@@ -1,14 +1,6 @@
----
-source: claude (via Floo)
-date: 2026-12-06
-about: machines/tower
----
+# tower recovery guide
 
-# tower recovery guide (runbook): how to fix or restore anything
-
-Please file as its own page (suggested `tower-runbook.md`, linked from machines.md "What runs on tower" and index.md); it is meant to be read in one go when something breaks. Written 2026-12-06 from a full read of tower. Rule still applies: ask Bhargav before running anything on tower.
-
-# tower: recovery guide
+Read in one go when something breaks. Written 2026-12-06 from a full read of tower (source: Claude note). Rule still applies: ask Bhargav before running anything on tower. Database ports: `private/machines-private.md`.
 
 ## First look
 Dashboard Tower tab (https://floomcp.cl9.site/dashboard#tower): every problem with a "how to fix". It's fed by Mad-Eye every minute; if Mad-Eye goes quiet, the tab turns red.
@@ -33,7 +25,7 @@ Timeouts: Docker stop timeout 30 s, Unraid shutdown timeout 180 s, VM shutdown 6
 - **Mount down or stale:** run its Start Mount script; then "Start Drive containers". Never delete `appdata/rclone/`: it is the Drive cache and can hold files not yet uploaded (57 GB for the media drive).
 - **Moony or Floo keep restarting:** the vault isn't reachable (pandora mount). Fix the mount; they recover alone.
 - **Container in a restart loop or unhealthy:** `docker logs --tail 50 <name>`. For an app with a database, check the database container first.
-- **App can't reach its database:** these apps connect through tower's own address and a port, not the container name: paperless → postgres 5433 + redis 6380; joplin → postgres 5434; chevereto → mariadb 3306; TubeArchivist → redis 6381 + Elasticsearch 9200. authentik uses container names `postgres` and `redis` on network `ibranet`.
+- **App can't reach its database:** paperless, joplin, chevereto and TubeArchivist connect through tower's own address and a port, not the container name (ports in `private/machines-private.md`). authentik uses container names `postgres` and `redis` on network `ibranet`.
 - **authentik-worker unhealthy** ("hasn't updated heartbeat"): `docker restart authentik-worker` (fixed this way 2026-12-06).
 - **Docker image ≥ 85 % full** (Tower tab warns): run the User Script `delete_dangling_images` by hand. To grow it: Settings → Docker, stop Docker, raise the size; growing keeps the containers. **Never delete or recreate docker.img without a backup**: Nextcloud AIO's volumes and a few anonymous volumes (e.g. Quickdrop's files) live inside it.
 - **Cache (NVMe) filling up:** look at Jellyfin transcodes (`appdata/binhex-jellyfin/cache/transcodes`, safe to empty when nothing is playing), the rclone cache, `nextcloud/`, `domains/` (VM disks).
