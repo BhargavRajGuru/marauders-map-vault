@@ -22,5 +22,13 @@ nobita checked over SSH; Hetzner SSH checked 2026-11-28).
 ## Not home machines
 **BhargavTUF** (work laptop) and the work Hermes/second brain belong to **unibrain**, not here.
 
-## To do
-- [ ] List what else runs on tower (all containers and VMs) with the date read.
+## What runs on tower
+Read 2026-12-06 with `docker ps -a` and `virsh list --all`. **Docker: 54 containers, 51 running, 3 stopped.** Stopped: OpenClaw (exited 5 weeks ago), nextcloud-aio-borgbackup (8 weeks ago), nextcloud-aio-watchtower (29 h ago, normal for AIO). Unhealthy: authentik-worker.
+- AI / home projects: Hermes-Agent, Hermes-Agent-fun, hindsight, openbot, Owlery, lunabook, moony, floo, n8n, MCP-Nextcloud
+- Nextcloud AIO: mastercontainer, apache, nextcloud, database, redis, collabora, talk, notify-push, imaginary, fulltextsearch, whiteboard (+ borgbackup, watchtower stopped)
+- Proxy / auth: NGINXProxyManager, authentik, authentik-worker, Tinyauth, postgres (12.5), redis (bitnami)
+- Docs / notes: paperless-ngx (+ postgresql16-paperless-ngx, redis-paperless-ngx), joplin-server (+ postgresql17-joplin), jotty, bentopdf
+- Media: binhex-jellyfin, navidrome, TubeArchivist (+ -ES, -Redis), hometube, FileBot, Chevereto (+ MariaDB-Official-Chevereto)
+- Files / sync / backup: binhex-syncthing, duplicati, FileBrowserQuantum, DumbDrop, Quickdrop
+- Dashboards / security: homarr, homepage, vaultwarden
+- **VMs:** nobita (running), Windows 11 (shut off)
