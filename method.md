@@ -59,10 +59,20 @@ Start from `templates/README.md`. Sections, in this order (leave out what doesn'
 
 ## D. The project's CLAUDE.md (and AGENTS.md) is short
 Start from `templates/CLAUDE.md`: read the README first; the repo's own rules; and the closing line
-"after any change: update README (section, to-dos, change log), commit, push". Add a short `AGENTS.md` that
-points to `CLAUDE.md`, so other AIs get the same rules.
+"after any change: update README (section, to-dos, change log), commit, push".
+**Since 2026-12-15 (Bhargav's decision):** every repo has `AGENTS.md`, which holds the rules (Codex, Hermes and
+others read that, not `CLAUDE.md`); `CLAUDE.md` starts with `@AGENTS.md`. This is how pince and marauders-map
+are done; it replaces the older "AGENTS.md points to CLAUDE.md".
 
 ## E. Keeping it alive
+- **Goal (Bhargav, 2026-12-15): a project's repo docs are enough for any AI, or a person without AI, to take over
+  without this chat's memory.** Nothing lives only in a chat or in an AI's private memory notes.
+- At the end of every session rewrite **Where we are** (lesson from pince, 2026-12-15: it was two releases behind
+  and would have misled a new AI first).
+- Every config file a person may need to change is named in **All folders of this project**, not only deep in Setup.
+- Optional, when non-technical people use the system: a short **Quick guide** for people at the top of the README,
+  and a plain `README.txt` in the server folder (pince: `/mnt/user/appdata/pince/README.txt`) for someone who looks
+  on the server without the repo or an AI.
 - Update docs **in the same step** as the work, never "at the end".
 - After every change: README (Where we are + change log) → commit → **push**. Then, if anything about *where*
   changed, drop a note in marauders-map's `pensieve/` (Moony updates the map); add a milestone for `timeline.md` to

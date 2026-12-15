@@ -26,7 +26,7 @@ One line per page. Read this first, then open only the pages the question needs.
 - The product (Moony's code, templates, skill, plan): GitHub `BhargavRajGuru/marauders-map`
 
 ## People
-_(none yet)_
+- `people/anshika.md`: his sister; uses pince
 
 ## Topics
 _(none yet)_

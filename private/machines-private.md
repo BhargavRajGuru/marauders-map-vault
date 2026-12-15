@@ -21,3 +21,8 @@ IPs, logins, keys and ports for the home machines. **Never served by Floo; only 
 
 ## tower: app database ports (from the recovery guide, 2026-12-06)
 - paperless → postgres 5433 + redis 6380; joplin → postgres 5434; chevereto → mariadb 3306; TubeArchivist → redis 6381 + Elasticsearch 9200.
+
+## tower: pince and RAGFlow ports (2026-12-14, from pince notes)
+- Same tower address as above. pince-router 8002 (admin key in `router.env` in its appdata, mode 600); pince 8003 (MCP and intake API; public only as `https://pincemcp.cl9.site/mcp` through Nginx Proxy Manager, host 63); RAGFlow web 8004, API 9380, admin API 9381.
+- ROGfractal's gpu-node: port 8000 inside WSL (mirrored networking); a Hyper-V firewall rule `pince-gpu-node` lets only tower reach it. Its parse key is in `D:\projects\pince\gpu-node\.env` (git-ignored); renewed 2026-12-14.
+- pince config on tower: `/mnt/user/appdata/pince/config/` (`keys.yaml`, `pince.env`, and `drive-inbox.conf` = which Drive folder belongs to which person).

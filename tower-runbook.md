@@ -27,7 +27,9 @@ Timeouts: Docker stop timeout 30 s, Unraid shutdown timeout 180 s, VM shutdown 6
 - **Container in a restart loop or unhealthy:** `docker logs --tail 50 <name>`. For an app with a database, check the database container first.
 - **App can't reach its database:** paperless, joplin, chevereto and TubeArchivist connect through tower's own address and a port, not the container name (ports in `private/machines-private.md`). authentik uses container names `postgres` and `redis` on network `ibranet`.
 - **authentik-worker unhealthy** ("hasn't updated heartbeat"): `docker restart authentik-worker` (fixed this way 2026-12-06).
-- **Docker image ≥ 85 % full** (Tower tab warns): run the User Script `delete_dangling_images` by hand. To grow it: Settings → Docker, stop Docker, raise the size; growing keeps the containers. **Never delete or recreate docker.img without a backup**: Nextcloud AIO's volumes and a few anonymous volumes (e.g. Quickdrop's files) live inside it.
+- **Docker image ≥ 85 % full** (Tower tab warns): run the User Script `delete_dangling_images` by hand. To grow it: Settings → Docker, stop Docker, raise the size; growing keeps the containers (done 2026-12-14: 64 → 128 GB). **Never delete or recreate docker.img without a backup**: Nextcloud AIO's volumes and a few anonymous volumes (e.g. Quickdrop's files) live inside it.
+- **MCP-Nextcloud exited after a Docker restart:** it started before Nextcloud was ready (502 on its OpenID address). Start it by hand once Nextcloud is healthy: `docker start MCP-Nextcloud` (needed 2026-12-14).
+- **openbot.run shows tower "not connected":** openbot repo README, section "If openbot.run shows tower not connected": `docker exec openbot openbot status`; if signed out, Bhargav runs `docker exec -it openbot openbot login` (email code; fixed this way 2026-12-08). After a Docker restart the state cleared by itself on 2026-12-14. The cause of the 2026-12-08 sign-out is unknown 🔍.
 - **Cache (NVMe) filling up:** look at Jellyfin transcodes (`appdata/binhex-jellyfin/cache/transcodes`, safe to empty when nothing is playing), the rclone cache, `nextcloud/`, `domains/` (VM disks).
 - **Nextcloud problem:** use the AIO interface (container nextcloud-aio-mastercontainer); never stop, update or remove its containers with docker commands.
 - **A disk fails:** single parity (parity2 slot empty). Replace the disk and let Unraid rebuild it. The backups sit on disk1, so they are rebuilt too.
@@ -62,7 +64,8 @@ Appdata = `/mnt/user/appdata/<folder>` (on the cache NVMe). "Backup" = in the Ap
 - **OpenClaw**: `openclaw/`, stopped on purpose (later). Backup (not started by it).
 - **Not in the backup:** bentopdf (no data), hometube (share `hometube` + a volume), jotty (share `jotty` on the array).
 - **Nextcloud AIO** (13 containers, managed by its mastercontainer): volumes inside docker.img; user data in share `nextcloud`, **cache-only on the single NVMe, no parity** (144 GB); own borg backup to share `nextcloud_backup`, last run 9 Oct. Skipped by the Appdata Backup; to be looked at separately.
-- **VMs**: nobita (running), Windows 11 (off); disks in `domains/` on the cache (304 GB), not backed up.
+- **VMs**: nobita (running); its disk in `domains/` on the cache is not backed up. The Windows 11 VM was removed 2026-12-14.
+- **pince group** (added 2026-12-14): `pince-router`, `pince`, RAGFlow's six containers and `ragflow-tei-cpu-1`. Appdata `pince-router/`, `pince/`, `ragflow/` (data in `ragflow/data/`). Books live in share `hogwarts` (array, parity). Whether these are in the Appdata Backup is 🔍 (new containers are skipped until switched on by hand). Details: `machines.md`.
 
 ## What protects what
 Array (disk1, 8 TB) + 1 parity disk: survives one dead disk, not deletion. Cache NVMe (1 TB, single): no redundancy; appdata copies go to disk1 via the Appdata Backup. Google Drive data: Google's copy. Off-site copy of appdata: none yet.

@@ -15,6 +15,11 @@ through `pensieve/`. Written 2026-12-06 from `method.md` and sessions.
 - **Ask before using another machine** (nobita, tower, pippo), every time, even read-only.
 - **Verify before claiming.** Facts come from the real system, with the date read; unverified is marked 🔍.
 - When he says something is wrong: check first, report, then ask.
+- **New code is Python** ("we always use python", 2026-12-10). Exception: `madeye.php` stays PHP because it runs on
+  Unraid itself, which has no Python.
+- **Don't burn tower's CPU** (2026-12-14): background work there runs capped and at low priority. Cleanups on
+  servers (e.g. `docker image prune`) are done by hand, never by an AI on its own.
+- **Best quality over speed** when parsing his books (2026-12-14): no fast modes, no quantized tricks.
 - Finish the project first; extras go to To-do → Later.
 - He trusts Claude most for jobs that decide things (e.g. Moony, the map's steward). Hermes runs on Codex and
   doesn't decide anything in the map.

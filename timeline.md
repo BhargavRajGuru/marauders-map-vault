@@ -33,6 +33,13 @@ gantt
     First /journal run                :milestone, 2026-10-30, 0d
     Rules moved into the vault        :milestone, 2026-10-31, 0d
 
+    section marauders-map
+    Dashboard Pippo tab and Lumos live :milestone, 2026-12-10, 0d
+
+    section pince
+    Design agreed, MinerU GPU node, router, service, search :active, pi, 2026-12-14, 2026-12-15
+    pince MCP public (Anshika's shelf) :milestone, 2026-12-14, 0d
+
     section Nextcloud MCP
     Setup started                     :milestone, 2026-10-31, 0d
 
