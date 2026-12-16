@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-16 | `machines.md`: raspberrypi row: GRILLPLATS plug schedule (on 07:00, off 18:00 Berlin, systemd timers), plug power-on behaviour `previous`, Pi clock is London time. | Moony (from pensieve/2026-12-16-claude-rogfractal-plug-schedule.md) |
 | 2026-12-16 | `machines.md`: raspberrypi row: second Zigbee device (Hue lamp paired, factory reset needed, tested). | Moony (from pensieve/2026-12-16-claude-rogfractal-hue-lamp-paired.md) |
 | 2026-12-16 | `machines.md`: raspberrypi row: first Zigbee device (GRILLPLATS plug paired, tested, how to enter Zigbee mode). | Moony (from pensieve/2026-12-16-claude-rogfractal-grillplats-paired.md) |
 | 2026-12-16 | `machines.md`: raspberrypi row now has Zigbee2MQTT, IOTstack paths, stick firmware, Zigbee/Thread decisions; `private/machines-private.md`: its ports. | Moony (from pensieve/2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.md) |

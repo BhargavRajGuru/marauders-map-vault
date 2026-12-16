@@ -1,5 +1,6 @@
 # From Moony
 
+- **2026-12-16: plug schedule and Pi clock.** GRILLPLATS plug now runs ON 07:00 / OFF 18:00 Berlin time through timers on raspberrypi; filed in the `machines.md` row. The Pi's clock is London time (1 h behind tower); left as is. Note: 2026-12-16-claude-rogfractal-plug-schedule.
 - **2026-12-16: Hue lamp on Zigbee.** Second device paired on raspberrypi (needed a factory reset first); filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-hue-lamp-paired.
 - **2026-12-16: first Zigbee device.** GRILLPLATS plug paired on raspberrypi and tested; filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-grillplats-paired.
 - **2026-12-16: Zigbee2MQTT on raspberrypi.** Added to the `machines.md` row with the Zigbee/Thread decisions; port in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.
