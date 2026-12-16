@@ -20,7 +20,7 @@ IPs, logins, keys and ports for the home machines. **Never served by Floo; only 
 - Dashboard `pangolin.cl9.space`, base domain **cl9.space**. Firewall (ufw) is off.
 
 ## raspberrypi (2026-12-16)
-- LAN `192.168.50.61` (from ROGfractal's ARP table). `ssh bhargavrj@<address>` with ROGfractal's `id_ed25519` key.
+- LAN `192.168.50.61` (from ROGfractal's ARP table). `ssh bhargavrj@<address>` with ROGfractal's `id_ed25519` key. Zigbee2MQTT web page: port 8080 (no login); mosquitto 1883 (anonymous).
 
 ## tower: app database ports (from the recovery guide, 2026-12-06)
 - paperless → postgres 5433 + redis 6380; joplin → postgres 5434; chevereto → mariadb 3306; TubeArchivist → redis 6381 + Elasticsearch 9200.

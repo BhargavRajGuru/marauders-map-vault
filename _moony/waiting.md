@@ -1,5 +1,6 @@
 # From Moony
 
+- **2026-12-16: Zigbee2MQTT on raspberrypi.** Added to the `machines.md` row with the Zigbee/Thread decisions; port in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.
 - **2026-12-16: new machine raspberrypi.** Added to `machines.md` (Pi 4, IOTstack containers, Zigbee dongle, nothing uses it yet); address in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi.
 
 - **2026-12-15: 24 notes filed (pince, Lumos, tower changes).** New: pince row in `projects.md`, `people/anshika.md` (light: sister, her pince shelf), pince/RAGFlow/hogwarts/Windows-VM-removed/docker.img 128 GB in `machines.md` and `tower-runbook.md`, ports in `private/`. `method.md` now says repo docs must let any AI take over, and that `AGENTS.md` holds the rules with `CLAUDE.md` importing it (the older "AGENTS.md points to CLAUDE.md" is gone). `profile.md` got: new code in Python, don't burn tower's CPU, cleanups by hand.
