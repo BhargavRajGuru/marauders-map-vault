@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-16 | `machines.md`: new raspberrypi row (Pi 4, IOTstack, Zigbee dongle); `private/machines-private.md`: its LAN address. | Moony (from pensieve/2026-12-16-claude-rogfractal-raspberrypi.md) |
 | 2026-12-15 | `method.md` (D, E): goal "any AI or person can take over from the repo docs", `AGENTS.md` holds rules and `CLAUDE.md` imports it, end-of-session "Where we are", Quick guide / `README.txt`. | Moony (from pensieve/2026-12-15-claude-rogfractal-method-any-ai-can-take-over.md) |
 | 2026-12-15 | `projects.md` (pince row: docs for people and any AI, pince 0.4.0 public MCP); `machines.md` (pince on tower). | Moony (from pensieve/2026-12-15-claude-rogfractal-pince-docs-for-everyone.md) |
 | 2026-12-15 | `profile.md`: new code in Python, don't burn tower's CPU, cleanups by hand, best quality for parsing. | Moony (from pensieve/2026-12-10-claude-lumos-live-and-decisions.md, pensieve/2026-12-14-claude-rogfractal-pince-search-and-mcp.md, pensieve/2026-12-14-claude-rogfractal-mineru-windows-tests.md) |
