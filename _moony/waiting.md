@@ -1,5 +1,6 @@
 # From Moony
 
+- **2026-12-16: first Zigbee device.** GRILLPLATS plug paired on raspberrypi and tested; filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-grillplats-paired.
 - **2026-12-16: Zigbee2MQTT on raspberrypi.** Added to the `machines.md` row with the Zigbee/Thread decisions; port in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.
 - **2026-12-16: new machine raspberrypi.** Added to `machines.md` (Pi 4, IOTstack containers, Zigbee dongle, nothing uses it yet); address in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi.
 

@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-16 | `machines.md`: raspberrypi row: first Zigbee device (GRILLPLATS plug paired, tested, how to enter Zigbee mode). | Moony (from pensieve/2026-12-16-claude-rogfractal-grillplats-paired.md) |
 | 2026-12-16 | `machines.md`: raspberrypi row now has Zigbee2MQTT, IOTstack paths, stick firmware, Zigbee/Thread decisions; `private/machines-private.md`: its ports. | Moony (from pensieve/2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.md) |
 | 2026-12-16 | `machines.md`: new raspberrypi row (Pi 4, IOTstack, Zigbee dongle); `private/machines-private.md`: its LAN address. | Moony (from pensieve/2026-12-16-claude-rogfractal-raspberrypi.md) |
 | 2026-12-15 | `method.md` (D, E): goal "any AI or person can take over from the repo docs", `AGENTS.md` holds rules and `CLAUDE.md` imports it, end-of-session "Where we are", Quick guide / `README.txt`. | Moony (from pensieve/2026-12-15-claude-rogfractal-method-any-ai-can-take-over.md) |
