@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-18 | `machines.md`: pippo row: RustDesk firewall question closed: Bhargav decided no firewall for now. | Moony (from pensieve/2026-12-18-claude-rogfractal-pippo-rustdesk-firewall-decision.md) |
 | 2026-12-18 | `machines.md`: pippo row: RustDesk lockdown (relay needs key, 6 stranger IDs removed, firewall question open 🔍); `private/machines-private.md`: RustDesk machine IDs. | Moony (from pensieve/2026-12-18-claude-rogfractal-pippo-rustdesk-lockdown.md) |
 | 2026-12-17 | `machines.md`: pippo row: RustDesk server updated to 1.1.16 (how, before-copy, key unchanged). | Moony (from pensieve/2026-12-17-claude-rogfractal-pippo-rustdesk-update.md) |
 | 2026-12-16 | `machines.md`: raspberrypi row: GRILLPLATS plug schedule (on 07:00, off 18:00 Berlin, systemd timers), plug power-on behaviour `previous`, Pi clock is London time. | Moony (from pensieve/2026-12-16-claude-rogfractal-plug-schedule.md) |
