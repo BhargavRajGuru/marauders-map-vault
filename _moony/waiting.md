@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-17: RustDesk on pippo updated.** Now 1.1.16, server key unchanged; filed in the `machines.md` row. Note: 2026-12-17-claude-rogfractal-pippo-rustdesk-update.
+
 - **2026-12-16: plug schedule and Pi clock.** GRILLPLATS plug now runs ON 07:00 / OFF 18:00 Berlin time through timers on raspberrypi; filed in the `machines.md` row. The Pi's clock is London time (1 h behind tower); left as is. Note: 2026-12-16-claude-rogfractal-plug-schedule.
 - **2026-12-16: Hue lamp on Zigbee.** Second device paired on raspberrypi (needed a factory reset first); filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-hue-lamp-paired.
 - **2026-12-16: first Zigbee device.** GRILLPLATS plug paired on raspberrypi and tested; filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-grillplats-paired.
