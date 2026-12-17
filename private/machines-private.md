@@ -29,3 +29,6 @@ IPs, logins, keys and ports for the home machines. **Never served by Floo; only 
 - Same tower address as above. pince-router 8002 (admin key in `router.env` in its appdata, mode 600); pince 8003 (MCP and intake API; public only as `https://pincemcp.cl9.site/mcp` through Nginx Proxy Manager, host 63); RAGFlow web 8004, API 9380, admin API 9381.
 - ROGfractal's gpu-node: port 8000 inside WSL (mirrored networking); a Hyper-V firewall rule `pince-gpu-node` lets only tower reach it. Its parse key is in `D:\projects\pince\gpu-node\.env` (git-ignored); renewed 2026-12-14.
 - pince config on tower: `/mnt/user/appdata/pince/config/` (`keys.yaml`, `pince.env`, and `drive-inbox.conf` = which Drive folder belongs to which person).
+
+## RustDesk machine IDs (read 2026-12-18 from ROGfractal RustDesk peers)
+- ROGfractal = 114538498, nobita = 11749612, BhargavTUF = 406994991. Two more IDs seen re-registering on pippo: 387472658, 437644419 (not named).

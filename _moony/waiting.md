@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-18: RustDesk on pippo locked down.** Relay now needs the key; 6 IDs registered by strangers deleted. Still open: outsiders can register IDs unless a firewall is added. The note also says BhargavTUF often drops off the network (suspected Modern Standby, unconfirmed); not filed, since that laptop belongs to unibrain. Note: 2026-12-18-claude-rogfractal-pippo-rustdesk-lockdown.
+
 - **2026-12-17: RustDesk on pippo updated.** Now 1.1.16, server key unchanged; filed in the `machines.md` row. Note: 2026-12-17-claude-rogfractal-pippo-rustdesk-update.
 
 - **2026-12-16: plug schedule and Pi clock.** GRILLPLATS plug now runs ON 07:00 / OFF 18:00 Berlin time through timers on raspberrypi; filed in the `machines.md` row. The Pi's clock is London time (1 h behind tower); left as is. Note: 2026-12-16-claude-rogfractal-plug-schedule.
