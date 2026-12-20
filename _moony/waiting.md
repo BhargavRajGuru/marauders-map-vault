@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-20: Weekly lint.** Checked links, index, stale dates, leftovers, secrets, sync debris: nothing to fix. Oldest "last checked" is 2026-11-27 (`machines.md`, 23 days; under 90). No notes in `pensieve/`.
+
 - **2026-12-18: RustDesk firewall decided.** No firewall on pippo for now (your decision); the open question in `machines.md` is closed. Note: 2026-12-18-claude-rogfractal-pippo-rustdesk-firewall-decision.
 
 - **2026-12-18: RustDesk on pippo locked down.** Relay now needs the key; 6 IDs registered by strangers deleted. Outsiders can still register IDs; no firewall, by decision. The note also says BhargavTUF often drops off the network (suspected Modern Standby, unconfirmed); not filed, since that laptop belongs to unibrain. Note: 2026-12-18-claude-rogfractal-pippo-rustdesk-lockdown.
