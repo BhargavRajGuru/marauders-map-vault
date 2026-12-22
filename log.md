@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-22 | `machines.md`: pince row: `_problems` issue closed by pince 0.4.1 (names from file names, 27 articles re-handed in, 0.4.0 image kept); `projects.md`: pince row says 0.4.1. | Moony (from pensieve/2026-12-22-claude-rogfractal-pince-041-naming.md) |
 | 2026-12-22 | `machines.md`: pince row: Drive door takes each file once (taken-list instead of delete), first upload, open `_problems` issue 🔍. | Moony (from pensieve/2026-12-22-claude-rogfractal-pince-drive-door-once.md) |
 | 2026-12-18 | `machines.md`: pippo row: RustDesk firewall question closed: Bhargav decided no firewall for now. | Moony (from pensieve/2026-12-18-claude-rogfractal-pippo-rustdesk-firewall-decision.md) |
 | 2026-12-18 | `machines.md`: pippo row: RustDesk lockdown (relay needs key, 6 stranger IDs removed, firewall question open 🔍); `private/machines-private.md`: RustDesk machine IDs. | Moony (from pensieve/2026-12-18-claude-rogfractal-pippo-rustdesk-lockdown.md) |

@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-22: pince 0.4.1 fixes the `_problems` issue.** Names now come from file names; 27 set-aside articles re-handed in; filed in `machines.md` and `projects.md`. Note: 2026-12-22-claude-rogfractal-pince-041-naming.
+
 - **2026-12-22: pince Drive door fixed.** It now remembers taken files instead of deleting them (Drive refuses, 403); filed in `machines.md`. Open: about half of the first 41 PDFs went to `_problems` (author/year not read). Note: 2026-12-22-claude-rogfractal-pince-drive-door-once.
 
 - **2026-12-20: Weekly lint.** Checked links, index, stale dates, leftovers, secrets, sync debris: nothing to fix. Oldest "last checked" is 2026-11-27 (`machines.md`, 23 days; under 90). No notes in `pensieve/`.
