@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-23: pince 0.5.0, design frozen until 2027-01-06.** Replaces the 0.4.2 marker approach (score decides; wrong-page passages 435 → 0 of 7,500). Filed in `machines.md`, `projects.md`; new rule in `method.md`. Note: 2026-12-23-claude-rogfractal-pince-050-score-and-freeze.
+
 - **2026-12-23: pince 0.4.2 fixes page markers.** Filed in `machines.md` and `projects.md`. Most stored books still have old (possibly wrong) page markers until `rebuild` is run on them. Note: 2026-12-23-claude-rogfractal-pince-042-page-markers.
 
 - **2026-12-22: pince 0.4.1 fixes the `_problems` issue.** Names now come from file names; 27 set-aside articles re-handed in; filed in `machines.md` and `projects.md`. Note: 2026-12-22-claude-rogfractal-pince-041-naming.

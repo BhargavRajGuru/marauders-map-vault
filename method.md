@@ -21,6 +21,9 @@ Learned from the home repos that work well (`hermes-home-unraid`, `setup-secondb
 - Dates always YYYY-MM-DD.
 - **Finish the project first.** Things not needed to make it work (backups, nice-to-haves) are not done now, but
   written in the project README under **To-do → Later** so they aren't forgotten. (2026-11-30)
+- **Decide by a measured score, not by guessing rules.** Ask the source data before writing a guessing rule. A fix
+  that needs a second fix means the design is wrong. Learned from pince (2026-12-23): adding and removing rules went
+  in loops until a score (`pince score`) decided; wrong-page passages went from 435 to 0 of 7,500.
 
 ## B. One project = one repo
 - Every home project has **one git repo**, backed up to a **private GitHub repo** under `BhargavRajGuru/`.

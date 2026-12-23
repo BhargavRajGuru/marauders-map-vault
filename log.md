@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-23 | `machines.md`: pince row: pince 0.5.0 replaces 0.4.2 (score, page-by-page text, design frozen until 2027-01-06); `projects.md`: pince row says 0.5.0; `method.md`: new rule on deciding by a measured score. | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-050-score-and-freeze.md) |
 | 2026-12-23 | `machines.md`: pince row: pince 0.4.2 (page markers fixed, `rebuild` command, most books still old markers); `projects.md`: pince row says 0.4.2. | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-042-page-markers.md) |
 | 2026-12-22 | `machines.md`: pince row: `_problems` issue closed by pince 0.4.1 (names from file names, 27 articles re-handed in, 0.4.0 image kept); `projects.md`: pince row says 0.4.1. | Moony (from pensieve/2026-12-22-claude-rogfractal-pince-041-naming.md) |
 | 2026-12-22 | `machines.md`: pince row: Drive door takes each file once (taken-list instead of delete), first upload, open `_problems` issue 🔍. | Moony (from pensieve/2026-12-22-claude-rogfractal-pince-drive-door-once.md) |
