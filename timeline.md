@@ -40,6 +40,9 @@ gantt
     Design agreed, MinerU GPU node, router, service, search :active, pi, 2026-12-14, 2026-12-15
     pince MCP public (Anshika's shelf) :milestone, 2026-12-14, 0d
 
+    section panda-isles
+    Plan written                      :milestone, 2026-12-24, 0d
+
     section Nextcloud MCP
     Setup started                     :milestone, 2026-10-31, 0d
 

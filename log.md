@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-24 | `projects.md`: new panda-isles row (planned, surprise gift); `timeline.md`: plan-written milestone. | Moony (from pensieve/2026-12-24-claude-rogfractal-panda-isles-new-project.md) |
 | 2026-12-23 | `machines.md`, `projects.md`: pince 0.5.0 final score (43 books redone, 0 wrong of 8,921 passages, 26/30 questions in top 5). | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-050-final-score.md) |
 | 2026-12-23 | `machines.md`: pince row: pince 0.5.0 replaces 0.4.2 (score, page-by-page text, design frozen until 2027-01-06); `projects.md`: pince row says 0.5.0; `method.md`: new rule on deciding by a measured score. | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-050-score-and-freeze.md) |
 | 2026-12-23 | `machines.md`: pince row: pince 0.4.2 (page markers fixed, `rebuild` command, most books still old markers); `projects.md`: pince row says 0.4.2. | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-042-page-markers.md) |
