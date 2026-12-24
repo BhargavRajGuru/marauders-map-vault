@@ -1,5 +1,6 @@
 # From Moony
 
+- **2026-12-24: panda-isles is active.** Step 1 built on ROGfractal (not yet on a phone); Node.js and Blender installed there. Filed in `projects.md`, `machines.md`, `timeline.md`. Note: 2026-12-24-claude-rogfractal-panda-isles-step-1.
 - **2026-12-24: new project panda-isles.** Row added to `projects.md` and a milestone to `timeline.md` (planned, family-gift surprise, kept inside the map only). Note: 2026-12-24-claude-rogfractal-panda-isles-new-project.
 
 - **2026-12-23: pince 0.5.0 final score.** All 43 books redone, 0 wrong-page of 8,921 passages, 26/30 questions found; filed in `machines.md`, `projects.md`. Note: 2026-12-23-claude-rogfractal-pince-050-final-score.
