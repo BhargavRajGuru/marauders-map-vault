@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-25 | `projects.md`: marauders-map row: pince dashboard card now live on tower and Pippo, with rollback paths. | Moony (from pensieve/2026-12-25-claude-rogfractal-dashboard-pince-card-live.md) |
 | 2026-12-25 | `projects.md`: marauders-map row: pince dashboard card built, not deployed yet. | Moony (from pensieve/2026-12-25-claude-rogfractal-dashboard-pince-card.md) |
 | 2026-12-24 | `projects.md`: panda-isles now active (step 1 built, branch `step-1-tiny-world`); `machines.md`: Node.js and Blender installed on ROGfractal; `timeline.md`: step 1 milestone. | Moony (from pensieve/2026-12-24-claude-rogfractal-panda-isles-step-1.md) |
 | 2026-12-24 | `projects.md`: new panda-isles row (planned, surprise gift); `timeline.md`: plan-written milestone. | Moony (from pensieve/2026-12-24-claude-rogfractal-panda-isles-new-project.md) |
