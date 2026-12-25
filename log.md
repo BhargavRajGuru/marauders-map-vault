@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2026-12-25 | `projects.md`: marauders-map row: pince dashboard card built, not deployed yet. | Moony (from pensieve/2026-12-25-claude-rogfractal-dashboard-pince-card.md) |
 | 2026-12-24 | `projects.md`: panda-isles now active (step 1 built, branch `step-1-tiny-world`); `machines.md`: Node.js and Blender installed on ROGfractal; `timeline.md`: step 1 milestone. | Moony (from pensieve/2026-12-24-claude-rogfractal-panda-isles-step-1.md) |
 | 2026-12-24 | `projects.md`: new panda-isles row (planned, surprise gift); `timeline.md`: plan-written milestone. | Moony (from pensieve/2026-12-24-claude-rogfractal-panda-isles-new-project.md) |
 | 2026-12-23 | `machines.md`, `projects.md`: pince 0.5.0 final score (43 books redone, 0 wrong of 8,921 passages, 26/30 questions in top 5). | Moony (from pensieve/2026-12-23-claude-rogfractal-pince-050-final-score.md) |

@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-25: dashboard pince card.** Built and pushed, not deployed yet on tower or pippo; filed in the marauders-map row of `projects.md`. Note: 2026-12-25-claude-rogfractal-dashboard-pince-card.
+
 - **2026-12-24: panda-isles is active.** Step 1 built on ROGfractal (not yet on a phone); Node.js and Blender installed there. Filed in `projects.md`, `machines.md`, `timeline.md`. Note: 2026-12-24-claude-rogfractal-panda-isles-step-1.
 - **2026-12-24: new project panda-isles.** Row added to `projects.md` and a milestone to `timeline.md` (planned, family-gift surprise, kept inside the map only). Note: 2026-12-24-claude-rogfractal-panda-isles-new-project.
 
