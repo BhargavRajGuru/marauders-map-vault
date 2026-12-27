@@ -1,5 +1,7 @@
 # From Moony
 
+- **2026-12-27: Weekly lint.** Checked links, index, secrets, private details in `people/`, sync debris, leftovers: nothing to fix. Removed the 2026-12-13 item (older than 14 days). Oldest "last checked" is 2026-11-27 (`machines.md`, 30 days; under 90). No notes in `pensieve/`.
+
 - **2026-12-25: pince card is live.** On tower (Floo, Mad-Eye) and pippo (Lumos); filed in the marauders-map row of `projects.md` with rollback paths. Mad-Eye warns (amber) that the last appdata and flash backups are older than 9 days. Note: 2026-12-25-claude-rogfractal-dashboard-pince-card-live.
 
 - **2026-12-25: dashboard pince card.** Built and pushed (now live, see above); filed in the marauders-map row of `projects.md`. Note: 2026-12-25-claude-rogfractal-dashboard-pince-card.
@@ -36,4 +38,3 @@
 - **2026-12-15: open question marked 🔍.** Whether the new pince/RAGFlow containers are in the Appdata Backup (new containers are skipped until switched on by hand).
 - **2026-12-14: two notes disagreed on the pince share name** (`pince` vs `hogwarts`); the later notes win: `hogwarts/pince/<user>/<subject>/<book>/`.
 
-- **2026-12-13: Weekly lint.** Checked links, index, stale dates, leftovers, secrets, sync debris: nothing to fix. The `[[topics/…]]`/`[[people/…]]` in the two README templates are placeholders, not broken links. Oldest "last checked" is 2026-11-27 (16 days). No notes in `pensieve/`.
