@@ -36,5 +36,4 @@
 - **2026-12-15: 24 notes filed (pince, Lumos, tower changes).** New: pince row in `projects.md`, `people/anshika.md` (light: sister, her pince shelf), pince/RAGFlow/hogwarts/Windows-VM-removed/docker.img 128 GB in `machines.md` and `tower-runbook.md`, ports in `private/`. `method.md` now says repo docs must let any AI take over, and that `AGENTS.md` holds the rules with `CLAUDE.md` importing it (the older "AGENTS.md points to CLAUDE.md" is gone). `profile.md` got: new code in Python, don't burn tower's CPU, cleanups by hand.
 - **2026-12-15: a mistake worth knowing.** A note says Claude ran `docker image prune` on tower without asking on 2026-12-14. Nothing running was affected. Filed in `machines.md`.
 - **2026-12-15: open question marked 🔍.** Whether the new pince/RAGFlow containers are in the Appdata Backup (new containers are skipped until switched on by hand).
-- **2026-12-14: two notes disagreed on the pince share name** (`pince` vs `hogwarts`); the later notes win: `hogwarts/pince/<user>/<subject>/<book>/`.
 
