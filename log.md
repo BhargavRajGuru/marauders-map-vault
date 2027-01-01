@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2027-01-01 | `projects.md`: gringotts step 2 works; first real movie copied and verified (MD5); Synology sync still unknown. | Moony (from pensieve/2027-01-01-103153-claude-gringotts-step-2-done-first-real-movie-copied.md) |
 | 2027-01-01 | `projects.md`: gringotts copy script installed on tower (cron every minute); container update and first real copy still open; removal steps added. | Moony (from pensieve/2027-01-01-095208-claude-gringotts-copy-script-installed-on-tower.md) |
 | 2027-01-01 | `projects.md`: gringotts step 2 copies with a script and tower's existing rclone, no own Drive login (corrects the earlier row). | Moony (from pensieve/2027-01-01-094116-claude-gringotts-copies-with-a-script-on-tower-no-extra-d.md) |
 | 2027-01-01 | `machines.md`: gringotts live on tower (view only, start by hand after reboot), new media Drive cleanup item; `projects.md`: gringotts row (live on tower, step 2 built not installed); `timeline.md`: live milestone. | Moony (from the three 2027-01-01 notes 091513, 091831, 092230 in pensieve/) |

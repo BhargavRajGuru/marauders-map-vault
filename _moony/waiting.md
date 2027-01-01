@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gringotts step 2 works.** First real movie (14 Phere) copied to `Snorlax/media/movies`, checked identical. Unknown: did it reach the Synology. Filed in `projects.md`. Note: 2027-01-01-103153.
+
 - **2027-01-01: gringotts copy script installed on tower.** Cron every minute, tested (refused the bad note); container still view-only until you press update in Unraid. Filed in `projects.md`. Note: 2027-01-01-095208.
 
 - **2027-01-01: gringotts needs no own Drive login.** Step 2 will copy via a tower script with tower's rclone (cron, every minute); corrects the item below. Not installed, waits for your yes. Filed in `projects.md`. Note: 2027-01-01-094116.
