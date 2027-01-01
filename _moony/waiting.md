@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gringotts step 1 built.** Row in `projects.md` now active (step 1 of 4, page only, ROGfractal, no copying yet); milestone in `timeline.md`. Notes: 2027-01-01-083239 and 2027-01-01-083704.
+
 - **2027-01-01: Synology and gringotts filed.** New Synology NAS row in `machines.md`, Jellyfin/Snorlax facts under tower, new planned project row `gringotts` in `projects.md` (name only proposed). Capital-S `Snorlax/media` from the correction note used. Notes: 2027-01-01-082640 and 2027-01-01-082844.
 
 - **2026-12-27: Weekly lint.** Checked links, index, secrets, private details in `people/`, sync debris, leftovers: nothing to fix. Removed the 2026-12-13 item (older than 14 days). Oldest "last checked" is 2026-11-27 (`machines.md`, 30 days; under 90). No notes in `pensieve/`.

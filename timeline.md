@@ -44,6 +44,9 @@ gantt
     Plan written                      :milestone, 2026-12-24, 0d
     Step 1 tiny world built           :milestone, 2026-12-24, 0d
 
+    section gringotts
+    Step 1 built (page, no copying)   :milestone, 2027-01-01, 0d
+
     section Nextcloud MCP
     Setup started                     :milestone, 2026-10-31, 0d
 
