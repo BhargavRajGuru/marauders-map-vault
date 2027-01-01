@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: Cloud Sync and cleanup progress.** Synology fetches `Snorlax/media` late at night (direction still unknown); Disenchantment seasons 1 to 3 filed; use `/storage/filebot-in` in FileBot for instant moves. Filed in `machines.md`, `projects.md`. Notes: 2027-01-01-125353, 125621.
+
 - **2027-01-01: gringotts step 2 works.** First real movie (14 Phere) copied to `Snorlax/media/movies`, checked identical. Unknown: did it reach the Synology. Filed in `projects.md`. Note: 2027-01-01-103153.
 
 - **2027-01-01: gringotts copy script installed on tower.** Cron every minute, tested (refused the bad note); container still view-only until you press update in Unraid. Filed in `projects.md`. Note: 2027-01-01-095208.
