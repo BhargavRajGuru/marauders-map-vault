@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2027-01-01 | `machines.md`: new Synology NAS row; tower: Jellyfin and media Drive facts (`Snorlax/media`, sizes). `projects.md`: new planned row gringotts (favourite movies safe at home). | Moony (from the two 2027-01-01 Synology notes in pensieve/) |
 | 2026-12-27 | Weekly lint: nothing to fix; removed an old item from `_moony/waiting.md`. | Moony (weekly lint) |
 | 2026-12-25 | `projects.md`: marauders-map row: pince dashboard card now live on tower and Pippo, with rollback paths. | Moony (from pensieve/2026-12-25-claude-rogfractal-dashboard-pince-card-live.md) |
 | 2026-12-25 | `projects.md`: marauders-map row: pince dashboard card built, not deployed yet. | Moony (from pensieve/2026-12-25-claude-rogfractal-dashboard-pince-card.md) |
