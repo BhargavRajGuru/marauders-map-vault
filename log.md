@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2027-01-01 | `machines.md`: gringotts container on tower, duplicate Spider-Man folder finding; `projects.md`: gringotts row updated; `method.md`: new step for projects that run on tower (GitHub, ghcr.io, Unraid template). | Moony (from pensieve/2027-01-01-085047-claude-gringotts-runs-on-tower-home-projects-reach-tower-.md) |
 | 2027-01-01 | `projects.md`: gringotts row now active (step 1 of 4 built, page only, runs on ROGfractal, qualities and Snorlax/media check, ticks decided); `timeline.md`: gringotts step 1 milestone. | Moony (from the two 2027-01-01 gringotts notes in pensieve/) |
 | 2027-01-01 | `machines.md`: new Synology NAS row; tower: Jellyfin and media Drive facts (`Snorlax/media`, sizes). `projects.md`: new planned row gringotts (favourite movies safe at home). | Moony (from the two 2027-01-01 Synology notes in pensieve/) |
 | 2026-12-27 | Weekly lint: nothing to fix; removed an old item from `_moony/waiting.md`. | Moony (weekly lint) |

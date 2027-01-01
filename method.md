@@ -98,6 +98,7 @@ are done; it replaces the older "AGENTS.md points to CLAUDE.md".
    git push -u origin main
    ```
    Run git yourself when you have a shell; give him the commands only when you can't.
+5. **Projects that run on tower** (Bhargav, 2027-01-01): do it the way Owlery and Lunabook do: push to GitHub, GitHub Actions tests and builds the image on ghcr.io, tower pulls it through an Unraid template (update button); secrets only in the Unraid form. Look up how it was done before instead of inventing a new way.
    Never put a token inside a remote URL.
 5. Brainstorm into the README first (decisions, open questions). Build only when he says so.
 
