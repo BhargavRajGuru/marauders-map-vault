@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2027-01-01 | `projects.md`: marauders-map row: dashboard Apps tab live on tower (seven own apps, list in Floo config, rollback image). The "not on tower yet" note was replaced by the live one. | Moony (from the two 2027-01-01 dashboard Apps tab notes in pensieve/) |
 | 2027-01-01 | `machines.md`: Synology Cloud Sync runs late at night; media Drive cleanup progress (Disenchantment filed, `/storage/filebot-in` rename tip); `projects.md`: same Cloud Sync fact in gringotts row. | Moony (from pensieve/2027-01-01-125353 and 125621 notes) |
 | 2027-01-01 | `projects.md`: gringotts step 2 works; first real movie copied and verified (MD5); Synology sync still unknown. | Moony (from pensieve/2027-01-01-103153-claude-gringotts-step-2-done-first-real-movie-copied.md) |
 | 2027-01-01 | `projects.md`: gringotts copy script installed on tower (cron every minute); container update and first real copy still open; removal steps added. | Moony (from pensieve/2027-01-01-095208-claude-gringotts-copy-script-installed-on-tower.md) |

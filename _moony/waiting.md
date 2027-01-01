@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: dashboard Apps tab is live.** Tile per own app at `/dashboard#apps`; list in Floo's config on tower; filed in the marauders-map row of `projects.md`. Notes: 2027-01-01-130025, 130234.
+
 - **2027-01-01: Cloud Sync and cleanup progress.** Synology fetches `Snorlax/media` late at night (direction still unknown); Disenchantment seasons 1 to 3 filed; use `/storage/filebot-in` in FileBot for instant moves. Filed in `machines.md`, `projects.md`. Notes: 2027-01-01-125353, 125621.
 
 - **2027-01-01: gringotts step 2 works.** First real movie (14 Phere) copied to `Snorlax/media/movies`, checked identical. Unknown: did it reach the Synology. Filed in `projects.md`. Note: 2027-01-01-103153.
