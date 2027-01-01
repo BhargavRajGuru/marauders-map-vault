@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gringotts on tower uses the private image.** Hand-built container removed; template `my-gringotts.xml` waits for you to add it in Unraid and type the Jellyfin key. Docker's GitHub login survives a reboot (now verified, so the older "unverified" item is settled). Filed in `machines.md`, `projects.md`. Note: 2027-01-01-090828.
+
 - **2027-01-01: gh on ROGfractal, gringotts repo.** `gh` is logged in on ROGfractal (until 2027-07-01); private repo and ghcr.io image for gringotts exist; images stay private, tower pulls via its read-only ghcr.io login (reboot survival unverified). Filed in `machines.md`, `method.md`, `projects.md`. Notes: 2027-01-01-085340 to 090122.
 
 - **2027-01-01: gringotts runs on tower.** Filed in `machines.md`, `projects.md`; new rule in `method.md` (tower projects go via GitHub, ghcr.io, Unraid template). Found: duplicate "Spider-Man Brand New Day (2026)" folder hides two Remux files from Jellyfin; not fixed. Note: 2027-01-01-085047.
