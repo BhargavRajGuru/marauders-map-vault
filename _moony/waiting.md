@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gh on ROGfractal, gringotts repo.** `gh` is logged in on ROGfractal (until 2027-07-01); private repo and ghcr.io image for gringotts exist; images stay private, tower pulls via its read-only ghcr.io login (reboot survival unverified). Filed in `machines.md`, `method.md`, `projects.md`. Notes: 2027-01-01-085340 to 090122.
+
 - **2027-01-01: gringotts runs on tower.** Filed in `machines.md`, `projects.md`; new rule in `method.md` (tower projects go via GitHub, ghcr.io, Unraid template). Found: duplicate "Spider-Man Brand New Day (2026)" folder hides two Remux files from Jellyfin; not fixed. Note: 2027-01-01-085047.
 
 - **2027-01-01: gringotts step 1 built.** Row in `projects.md` now active (step 1 of 4, page only, ROGfractal, no copying yet); milestone in `timeline.md`. Notes: 2027-01-01-083239 and 2027-01-01-083704.

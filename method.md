@@ -90,15 +90,15 @@ are done; it replaces the older "AGENTS.md points to CLAUDE.md".
 2. Make the folder (`D:\projects\<repo>` or `~/<repo>`), `git init`, copy both templates, fill the title and status (planned).
 3. Drop a note in marauders-map's `pensieve/` with the new project's row for `projects.md` (and `machines.md` if a
    new machine appears); Moony files it.
-4. Create the private GitHub repo and push. `gh` is only on nobita; **ask him first** (nobita has its own
-   purpose and is not a helper machine), or let him create the repo on github.com. With his yes, from ROGfractal:
+4. Create the private GitHub repo and push. `gh` is logged in on ROGfractal (since 2027-01-01); **ask him first**, or let him create the repo on
+   github.com. With his yes, from ROGfractal:
    ```bash
-   ssh bhargavrj@nobita 'gh repo create BhargavRajGuru/<repo> --private'
+   gh repo create BhargavRajGuru/<repo> --private
    git remote add origin https://github.com/BhargavRajGuru/<repo>.git
    git push -u origin main
    ```
    Run git yourself when you have a shell; give him the commands only when you can't.
-5. **Projects that run on tower** (Bhargav, 2027-01-01): do it the way Owlery and Lunabook do: push to GitHub, GitHub Actions tests and builds the image on ghcr.io, tower pulls it through an Unraid template (update button); secrets only in the Unraid form. Look up how it was done before instead of inventing a new way.
+5. **Projects that run on tower** (Bhargav, 2027-01-01): do it the way Owlery and Lunabook do: push to GitHub, GitHub Actions tests and builds the image on ghcr.io, tower pulls it through an Unraid template (update button); secrets only in the Unraid form. Look up how it was done before instead of inventing a new way. App images are private by default (Bhargav, 2027-01-01); tower pulls them with its read-only ghcr.io login (see `machines.md`).
    Never put a token inside a remote URL.
 5. Brainstorm into the README first (decisions, open questions). Build only when he says so.
 
