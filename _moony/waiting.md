@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gringotts copy script installed on tower.** Cron every minute, tested (refused the bad note); container still view-only until you press update in Unraid. Filed in `projects.md`. Note: 2027-01-01-095208.
+
 - **2027-01-01: gringotts needs no own Drive login.** Step 2 will copy via a tower script with tower's rclone (cron, every minute); corrects the item below. Not installed, waits for your yes. Filed in `projects.md`. Note: 2027-01-01-094116.
 
 - **2027-01-01: gringotts live on tower; media cleanup started.** Filed in `machines.md`, `projects.md`, `timeline.md`. Step 2 is built but waits for your yes (own Drive login on tower). After a tower reboot start gringotts by hand. Media cleanup: one zip done, 205 zips not in the library, `.mkv.mkv` cause found. Notes: 2027-01-01-091513, 091831, 092230.
