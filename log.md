@@ -5,6 +5,7 @@ Moved here from `README.md` on 2026-12-06; older rows have no "who".
 
 | Date | Change | Who |
 |---|---|---|
+| 2027-01-01 | `machines.md`: gringotts live on tower (view only, start by hand after reboot), new media Drive cleanup item; `projects.md`: gringotts row (live on tower, step 2 built not installed); `timeline.md`: live milestone. | Moony (from the three 2027-01-01 notes 091513, 091831, 092230 in pensieve/) |
 | 2027-01-01 | `machines.md`, `projects.md`: gringotts on tower now uses the private ghcr.io image and an Unraid template; hand-built container removed; docker login survives reboot. | Moony (from pensieve/2027-01-01-090828-claude-gringotts-on-tower-private-image-and-template-in-p.md) |
 | 2027-01-01 | `machines.md`: gh on ROGfractal logged in, gringotts repo/image facts, ghcr.io login on tower; `method.md`: step 4 uses gh from ROGfractal, app images private by default; `projects.md`: gringotts repo filled in. | Moony (from the four 2027-01-01 gh/gringotts notes in pensieve/) |
 | 2027-01-01 | `machines.md`: gringotts container on tower, duplicate Spider-Man folder finding; `projects.md`: gringotts row updated; `method.md`: new step for projects that run on tower (GitHub, ghcr.io, Unraid template). | Moony (from pensieve/2027-01-01-085047-claude-gringotts-runs-on-tower-home-projects-reach-tower-.md) |

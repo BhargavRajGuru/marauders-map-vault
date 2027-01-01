@@ -46,6 +46,7 @@ gantt
 
     section gringotts
     Step 1 built (page, no copying)   :milestone, 2027-01-01, 0d
+    Live on tower (view only)         :milestone, 2027-01-01, 0d
 
     section Nextcloud MCP
     Setup started                     :milestone, 2026-10-31, 0d
