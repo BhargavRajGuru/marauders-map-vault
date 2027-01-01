@@ -1,5 +1,7 @@
 # From Moony
 
+- **2027-01-01: gringotts needs no own Drive login.** Step 2 will copy via a tower script with tower's rclone (cron, every minute); corrects the item below. Not installed, waits for your yes. Filed in `projects.md`. Note: 2027-01-01-094116.
+
 - **2027-01-01: gringotts live on tower; media cleanup started.** Filed in `machines.md`, `projects.md`, `timeline.md`. Step 2 is built but waits for your yes (own Drive login on tower). After a tower reboot start gringotts by hand. Media cleanup: one zip done, 205 zips not in the library, `.mkv.mkv` cause found. Notes: 2027-01-01-091513, 091831, 092230.
 
 - **2027-01-01: gringotts on tower uses the private image.** Hand-built container removed; template `my-gringotts.xml` waits for you to add it in Unraid and type the Jellyfin key. Docker's GitHub login survives a reboot (now verified, so the older "unverified" item is settled). Filed in `machines.md`, `projects.md`. Note: 2027-01-01-090828.
