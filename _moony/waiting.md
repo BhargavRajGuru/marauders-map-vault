@@ -24,16 +24,3 @@
 - **2026-12-18: RustDesk firewall decided.** No firewall on pippo for now (your decision); the open question in `machines.md` is closed. Note: 2026-12-18-claude-rogfractal-pippo-rustdesk-firewall-decision.
 
 - **2026-12-18: RustDesk on pippo locked down.** Relay now needs the key; 6 IDs registered by strangers deleted. Outsiders can still register IDs; no firewall, by decision. The note also says BhargavTUF often drops off the network (suspected Modern Standby, unconfirmed); not filed, since that laptop belongs to unibrain. Note: 2026-12-18-claude-rogfractal-pippo-rustdesk-lockdown.
-
-- **2026-12-17: RustDesk on pippo updated.** Now 1.1.16, server key unchanged; filed in the `machines.md` row. Note: 2026-12-17-claude-rogfractal-pippo-rustdesk-update.
-
-- **2026-12-16: plug schedule and Pi clock.** GRILLPLATS plug now runs ON 07:00 / OFF 18:00 Berlin time through timers on raspberrypi; filed in the `machines.md` row. The Pi's clock is London time (1 h behind tower); left as is. Note: 2026-12-16-claude-rogfractal-plug-schedule.
-- **2026-12-16: Hue lamp on Zigbee.** Second device paired on raspberrypi (needed a factory reset first); filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-hue-lamp-paired.
-- **2026-12-16: first Zigbee device.** GRILLPLATS plug paired on raspberrypi and tested; filed in the `machines.md` row. Note: 2026-12-16-claude-rogfractal-grillplats-paired.
-- **2026-12-16: Zigbee2MQTT on raspberrypi.** Added to the `machines.md` row with the Zigbee/Thread decisions; port in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi-zigbee2mqtt.
-- **2026-12-16: new machine raspberrypi.** Added to `machines.md` (Pi 4, IOTstack containers, Zigbee dongle, nothing uses it yet); address in `private/`. Note: 2026-12-16-claude-rogfractal-raspberrypi.
-
-- **2026-12-15: 24 notes filed (pince, Lumos, tower changes).** New: pince row in `projects.md`, `people/anshika.md` (light: sister, her pince shelf), pince/RAGFlow/hogwarts/Windows-VM-removed/docker.img 128 GB in `machines.md` and `tower-runbook.md`, ports in `private/`. `method.md` now says repo docs must let any AI take over, and that `AGENTS.md` holds the rules with `CLAUDE.md` importing it (the older "AGENTS.md points to CLAUDE.md" is gone). `profile.md` got: new code in Python, don't burn tower's CPU, cleanups by hand.
-- **2026-12-15: a mistake worth knowing.** A note says Claude ran `docker image prune` on tower without asking on 2026-12-14. Nothing running was affected. Filed in `machines.md`.
-- **2026-12-15: open question marked 🔍.** Whether the new pince/RAGFlow containers are in the Appdata Backup (new containers are skipped until switched on by hand).
-
